@@ -1,0 +1,113 @@
+==============================================================
+  CHORD LOOP ANALYSER  (timestamp-validated)
+==============================================================
+
+  File         : c:\Users\chris\Documents\finalyearproject\chordtempokey\results\chord.txt
+  Total chords : 130
+  Duration     : 233.4s  (3.89 min)
+  Unique chords: ['C#:maj', 'D#:maj', 'F:min', 'G#:maj']
+
+  Sections detected: 3
+    Section 1: 0.9s - 108.8s  (107.9s, 61 chords)  vocab=['C#', 'D#', 'Fm', 'G#']
+    Section 2: 108.8s - 178.3s  (69.5s, 40 chords)  vocab=['C#', 'D#', 'Fm', 'G#']
+    Section 3: 178.3s - 234.3s  (56.0s, 29 chords)  vocab=['C#', 'D#', 'Fm', 'G#']
+
+--------------------------------------------------------------
+  SECTION 1  [0.9s - 108.8s]
+--------------------------------------------------------------
+
+  Loop pattern  : C# - D# - G# - Fm
+  Loop length   : 4 chords
+  Verified loops: 15
+
+  Timing (per loop):
+    Median duration : 6.900s
+    Std deviation   : 0.146s  (very stable)
+
+  Per-chord timing (mean +/- stdev across all loops):
+    C#      1.74s +/- 0.210s    [100% agreement]
+    D#      1.67s +/- 0.258s    [100% agreement]
+    G#      1.83s +/- 0.276s    [100% agreement]
+    Fm      1.72s +/- 0.240s    [100% agreement]
+
+  Loop timeline:
+    Loop   1  @    0.90s  dur=6.90s
+    Loop   2  @    7.80s  dur=6.70s
+    Loop   3  @   14.50s  dur=7.30s
+    Loop   4  @   21.80s  dur=6.80s
+    Loop   5  @   28.60s  dur=7.10s
+    Loop   6  @   35.70s  dur=6.80s
+    Loop   7  @   42.50s  dur=7.00s
+    Loop   8  @   49.50s  dur=6.90s
+    Loop   9  @   56.40s  dur=7.00s
+    Loop  10  @   63.40s  dur=7.00s
+    Loop  11  @   70.40s  dur=6.90s
+    Loop  12  @   77.30s  dur=7.10s
+    Loop  13  @   84.40s  dur=6.90s
+    Loop  14  @   91.30s  dur=6.90s
+    Loop  15  @   98.20s  dur=7.00s
+
+--------------------------------------------------------------
+  SECTION 2  [108.8s - 178.3s]
+--------------------------------------------------------------
+
+  Loop pattern  : G# - Fm - C# - D#
+  Loop length   : 4 chords
+  Verified loops: 8
+  Rejected      : 2  (failed timing validation)
+
+  Timing (per loop):
+    Median duration : 6.950s
+    Std deviation   : 0.108s  (very stable)
+
+  Per-chord timing (mean +/- stdev across all loops):
+    G#      1.67s +/- 0.139s    [90% agreement]
+    Fm      1.79s +/- 0.136s    [100% agreement]
+    C#      1.69s +/- 0.099s    [100% agreement]
+    D#      1.80s +/- 0.076s    [80% agreement]
+
+  Loop timeline:
+    Loop   1  @  108.80s  dur=6.80s
+    Loop   2  @  115.60s  dur=6.90s
+    Loop   3  @  122.50s  dur=7.00s
+    Loop   4  @  129.50s  dur=7.00s
+    Loop   5  @  136.50s  dur=6.90s
+    Loop   6  @  143.40s  dur=7.00s
+    Loop   7  @  150.40s  dur=6.90s
+    Loop   8  @  157.30s  dur=7.10s
+
+  Rejected instances:
+    Loop   9  @  164.40s  reason: harmonic mismatch at pos 3: expected D#, got Fm
+    Loop  10  @  171.20s  reason: harmonic mismatch at pos 0: expected G#, got C#; pos 3: expected D#, got Fm
+
+--------------------------------------------------------------
+  SECTION 3  [178.3s - 234.3s]
+--------------------------------------------------------------
+
+  Loop pattern  : Fm - C# - D# - G#
+  Loop length   : 4 chords
+  Verified loops: 5
+  Rejected      : 2  (failed timing validation)
+
+  Timing (per loop):
+    Median duration : 7.100s
+    Std deviation   : 0.621s  (some variation)
+
+  Per-chord timing (mean +/- stdev across all loops):
+    Fm      1.82s +/- 0.110s    [86% agreement]
+    C#      1.64s +/- 0.089s    [100% agreement]
+    D#      1.94s +/- 0.089s    [100% agreement]
+    G#      1.60s +/- 0.100s    [86% agreement]
+
+  Loop timeline:
+    Loop   2  @  186.80s  dur=6.90s
+    Loop   3  @  193.70s  dur=7.10s
+    Loop   4  @  200.80s  dur=6.80s
+    Loop   5  @  207.60s  dur=7.10s
+    Loop   6  @  214.70s  dur=7.10s
+
+  Rejected instances:
+    Loop   1  @  178.30s  reason: harmonic mismatch at pos 0: expected Fm, got D#
+    Loop   7  @  221.80s  reason: harmonic mismatch at pos 3: expected G#, got Fm
+
+==============================================================
